@@ -50,6 +50,11 @@
       "title": "云际航线",
       "url": "https://abox.run/open?source=resv2&id=com.sxm.kern.skybound&provider=OfficialV2",
       "icon": "airplane-taxiing"
+    },
+    {
+      "title": "Kern开发文档",
+      "url": "https://github.com/KernGameStudio/KernSDK",
+      "icon": "code"
     }
   ],
   "downloads": {
