@@ -59,9 +59,9 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "file_name": "downloads/Kern-Band10-3.1.33.canopus",
-      "versionCode": 12,
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -70,9 +70,9 @@
       }
     },
     "xmb10nfc": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "file_name": "downloads/Kern-Band10-3.1.33.canopus",
-      "versionCode": 12,
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -81,9 +81,9 @@
       }
     },
     "xmb10p": {
-      "version": "0.1.0",
-      "file_name": "downloads/Kern-Band10Pro-3.101.043.canopus",
-      "versionCode": 12,
+      "version": "0.1.2",
+      "file_name": "downloads/Kern-Band10Pro-3.101.043-0.1.2-v14.canopus",
+      "versionCode": 14,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -92,9 +92,9 @@
       }
     },
     "xmb9p": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "file_name": "downloads/Kern-Band9Pro-3.1.190.canopus",
-      "versionCode": 12,
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -103,9 +103,9 @@
       }
     },
     "xmb11": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "file_name": "downloads/Kern-Band11-4.100.179-211.canopus",
-      "versionCode": 13,
+      "versionCode": 14,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -115,9 +115,9 @@
       }
     },
     "xmb11nfc": {
-      "version": "0.1.0",
+      "version": "0.1.1",
       "file_name": "downloads/Kern-Band11-4.100.179-211.canopus",
-      "versionCode": 13,
+      "versionCode": 14,
       "canopus": {
         "abi": 2,
         "targets": [
@@ -127,9 +127,9 @@
       }
     },
     "xmrw6": {
-      "version": "0.1.1",
+      "version": "0.1.2",
       "file_name": "downloads/Kern-RW6-3.100.031.canopus",
-      "versionCode": 12,
+      "versionCode": 13,
       "canopus": {
         "abi": 2,
         "targets": [
